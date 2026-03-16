@@ -1,8 +1,0 @@
-{
-  "venvPath": ".",
-  "venv": "venv",
-  "pythonVersion": "3.10",
-  "include": ["."],
-  "exclude": ["venv", "__pycache__"],
-  "extraPaths": [".", "venv/Lib/site-packages"]
-}
